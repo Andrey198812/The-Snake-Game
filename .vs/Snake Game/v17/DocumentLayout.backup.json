@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VS\\repos\\Snake Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|d:\\vs\\repos\\snake game\\snake game\\basegamelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\basegamelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|d:\\vs\\repos\\snake game\\snake game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|d:\\vs\\repos\\snake game\\snake game\\consoleinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\consoleinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|d:\\vs\\repos\\snake game\\snake game\\cell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\cell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|d:\\vs\\repos\\snake game\\snake game\\snakegameplaystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\snakegameplaystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|d:\\vs\\repos\\snake game\\snake game\\snakegamelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\snakegamelogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|d:\\vs\\repos\\snake game\\snake game\\basegamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8176C9-75E8-450A-B31A-BAA5E7149FF1}|Snake Game\\Snake Game.csproj|solutionrelative:snake game\\basegamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseGameLogic.cs",
+              "DocumentMoniker": "D:\\VS\\repos\\Snake Game\\Snake Game\\BaseGameLogic.cs",
+              "RelativeDocumentMoniker": "Snake Game\\BaseGameLogic.cs",
+              "ToolTip": "D:\\VS\\repos\\Snake Game\\Snake Game\\BaseGameLogic.cs",
+              "RelativeToolTip": "Snake Game\\BaseGameLogic.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T16:31:31.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SnakeGameLogic.cs",
+              "DocumentMoniker": "D:\\VS\\repos\\Snake Game\\Snake Game\\SnakeGameLogic.cs",
+              "RelativeDocumentMoniker": "Snake Game\\SnakeGameLogic.cs",
+              "ToolTip": "D:\\VS\\repos\\Snake Game\\Snake Game\\SnakeGameLogic.cs",
+              "RelativeToolTip": "Snake Game\\SnakeGameLogic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T16:30:54.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleInput.cs",
+              "DocumentMoniker": "D:\\VS\\repos\\Snake Game\\Snake Game\\ConsoleInput.cs",
+              "RelativeDocumentMoniker": "Snake Game\\ConsoleInput.cs",
+              "ToolTip": "D:\\VS\\repos\\Snake Game\\Snake Game\\ConsoleInput.cs",
+              "RelativeToolTip": "Snake Game\\ConsoleInput.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wDwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T17:28:00.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cell.cs",
+              "DocumentMoniker": "D:\\VS\\repos\\Snake Game\\Snake Game\\Cell.cs",
+              "RelativeDocumentMoniker": "Snake Game\\Cell.cs",
+              "ToolTip": "D:\\VS\\repos\\Snake Game\\Snake Game\\Cell.cs",
+              "RelativeToolTip": "Snake Game\\Cell.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:50:27.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SnakeGameplayState.cs",
+              "DocumentMoniker": "D:\\VS\\repos\\Snake Game\\Snake Game\\SnakeGameplayState.cs",
+              "RelativeDocumentMoniker": "Snake Game\\SnakeGameplayState.cs",
+              "ToolTip": "D:\\VS\\repos\\Snake Game\\Snake Game\\SnakeGameplayState.cs",
+              "RelativeToolTip": "Snake Game\\SnakeGameplayState.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:44:01.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseGameState.cs",
+              "DocumentMoniker": "D:\\VS\\repos\\Snake Game\\Snake Game\\BaseGameState.cs",
+              "RelativeDocumentMoniker": "Snake Game\\BaseGameState.cs",
+              "ToolTip": "D:\\VS\\repos\\Snake Game\\Snake Game\\BaseGameState.cs",
+              "RelativeToolTip": "Snake Game\\BaseGameState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:38:40.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VS\\repos\\Snake Game\\Snake Game\\Program.cs",
+              "RelativeDocumentMoniker": "Snake Game\\Program.cs",
+              "ToolTip": "D:\\VS\\repos\\Snake Game\\Snake Game\\Program.cs",
+              "RelativeToolTip": "Snake Game\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T16:37:34.459Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
